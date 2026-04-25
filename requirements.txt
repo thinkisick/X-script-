@@ -1,0 +1,17 @@
+# Core async HTTP
+httpx[http2]>=0.27.0
+
+# Twitter API v2 (optional convenience wrapper, we use raw httpx)
+# tweepy>=4.14.0  # uncomment if you prefer tweepy over raw httpx
+
+# Browser automation (Option B)
+playwright>=1.44.0
+
+# AI summarisation
+openai>=1.35.0
+
+# Progress bars
+tqdm>=4.66.0
+
+# Environment variable loading
+python-dotenv>=1.0.0
